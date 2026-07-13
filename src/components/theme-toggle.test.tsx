@@ -1,0 +1,2 @@
+import { render,screen } from "@testing-library/react";import userEvent from "@testing-library/user-event";import { describe,expect,it } from "vitest";import { ThemeToggle } from "./theme-toggle";
+describe("ThemeToggle",()=>{it("persists selection",async()=>{localStorage.clear();render(<ThemeToggle/>);await userEvent.click(screen.getByRole("button"));expect(localStorage.getItem("gbs-theme")).toBe("midnight")})});

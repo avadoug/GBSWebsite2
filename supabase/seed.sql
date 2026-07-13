@@ -1,0 +1,2 @@
+-- Core rooms and the public board are seeded by the migration so production and local setup match.
+-- Demo members/messages remain in the isolated browser demo adapter and never enter production data.

@@ -1,0 +1,2 @@
+import Link from "next/link";
+export function ConfigurationRequired({feature}:{feature:string}){return <section className="config-state"><p className="eyebrow">Configuration required</p><h1>{feature} is waiting for Supabase.</h1><p>Add the public project URL and anon key, apply migrations, then restart the app. No insecure local fallback has been enabled.</p><Link className="button" href="/">Return home</Link></section>}

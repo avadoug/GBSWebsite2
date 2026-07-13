@@ -1,0 +1,1 @@
+import Link from "next/link";export default function NotFound(){return <section className="not-found"><div aria-hidden="true">404 ✦</div><p className="eyebrow">Specimen not found</p><h1>This path grew wild.</h1><p>The page may have moved, or the marker was never planted.</p><Link className="button" href="/">Return to the garden</Link></section>}

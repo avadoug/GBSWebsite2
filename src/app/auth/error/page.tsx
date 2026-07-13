@@ -1,0 +1,1 @@
+import Link from "next/link";export default function AuthError(){return <section className="config-state"><p className="eyebrow">Authentication</p><h1>The garden gate did not open.</h1><p>The Discord sign-in could not be completed. Check the Supabase provider and callback configuration, then try again.</p><Link className="button" href="/">Return home</Link></section>}

@@ -1,0 +1,1 @@
+"use client";export default function ErrorPage({reset}:{reset:()=>void}){return <section className="config-state"><p className="eyebrow">Something went sideways</p><h1>The garden hit a rough patch.</h1><p>No content was submitted. Try the view again or return home.</p><button className="button" onClick={reset}>Try again</button></section>}

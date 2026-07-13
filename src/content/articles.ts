@@ -1,0 +1,6 @@
+export const articles=[
+ {slug:"grow-journal",title:"How to Keep a Grow Journal People Can Actually Learn From",dek:"A useful record preserves context, not just conclusions.",sections:["Start with the environment","Change one thing at a time","Photograph patterns, write the conditions","Record uncertainty","Close the loop"]},
+ {slug:"breeder-notes",title:"Breeder Notes: Documenting Traits Without the Hype",dek:"Observation becomes knowledge when definitions stay stable.",sections:["Define the trait before scoring it","Separate observation from interpretation","Track the whole population","Keep unfavorable notes","Use humble language"]},
+ {slug:"respect-the-room",title:"Respect the Plant, Respect the Room",dek:"A strong room is generous, specific, and safe.",sections:["Ask before advising","Experience is not universal","Credit original work","Protect privacy","Keep commerce out"]},
+ {slug:"local-rules",title:"Know Your Local Rules Before You Grow",dek:"Laws change. Verify current rules with official local sources.",sections:["Start with official sources","Check every relevant jurisdiction","Understand housing and workplace rules","Do not rely on community posts as legal advice","Recheck before acting"]},
+] as const;

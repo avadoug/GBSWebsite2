@@ -1,0 +1,7 @@
+"use client";
+import { useState } from "react";
+
+export function SettingsForm({ demo = false }: { demo?: boolean }) {
+  const [saved,setSaved]=useState(false);
+  return <form className="settings-form" onSubmit={event=>{event.preventDefault();setSaved(true)}}><fieldset><legend>Public profile</legend><label>Display name<input defaultValue={demo?"Demo Member":""} maxLength={40}/></label><label>Bio<textarea defaultValue={demo?"Learning, documenting, making.":""} maxLength={240}/></label><label>Interests<select multiple defaultValue={demo?["Plant Fan","Artist"]:[]}><option>Grower</option><option>Breeder</option><option>Plant Fan</option><option>Artist</option></select></label></fieldset><fieldset><legend>Notifications & display</legend><label className="check"><input type="checkbox" defaultChecked/> Show connection recovery notices</label><label className="check"><input type="checkbox"/> High-contrast wall controls</label><label className="check"><input type="checkbox"/> Email notifications (when enabled)</label></fieldset><button className="button">Save preferences</button>{saved&&<p role="status">{demo?"Preferences saved for this demo.":"Production profile writes are not implemented."}</p>}<section className="danger-zone"><h2>Account controls</h2><button type="button">Review blocked members</button><button type="button">Request account deletion</button><p>Deletion requests anonymize public content where complete removal would break conversation or moderation history.</p></section></form>;
+}
